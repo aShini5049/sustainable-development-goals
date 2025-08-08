@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="index.js"></script>
+</head>
+<body>
+
+
+        <nav>
+
+            <img src="WhatsApp_Image_2024-03-27_at_08.16.44_4fc4728a-removebg-preview.png" class="logo" alt="">
+
+
+            <ul>
+                <li><a href="home.html"><b> Home </b></a></li>
+                <li><a href="gallery,html"><b> Gallery </b></a></li>
+                <li><a href="shop.html"><b> Shop </b></a></li>
+                <li><a href="profile.html"><b> Profile </b></a></li>
+                <li><a href="feedback.html"><b> Feedback </b></a></li>
+                <li><a href="team.html"><b> Team </b></a></li>
+            </ul>
+
+        </nav><br>
+        <hr style="width: 100%; height: 2px;">
+
+        <section class="section-cta" id="cta">
+            <div class="container">
+
+            <div class="cta">
+                <div class="feedback-img-box">
+                    <img src="african-leopard-female-pose-beautiful-evening-light.jpg" class="feedback-img-1" alt="">
+
+                    <img src="animal-1850192_1280.jpg" class="feedback-img-2" alt="">
+
+                    <img src="ducks-8288033_1280.jpg" class="feedback-img-3" alt="">
+
+                    <img src="monkey-4036088_1280.jpg" class="feedback-img-4" alt="">
+
+                    
+                </div>
+
+                <div class="cta-text-box">
+                <h2 class="heading-secondary">Give Us Your Valuable Feedback!</h2>
+                <p class="cta-text">
+                    Thank you for your feedback! At EcoEden, we value your input
+                    and use it to improve our services.
+                </p>
+                <form class="cta-form" action="#">
+                    <div>
+                    <label for="full-name">Full name</label>
+                    <input id="full-name" type="text" placeholder="Enter your name here.." >
+                    </div>
+
+                    <div>
+                    <label for="email">Email address</label>
+                    <input id="email" type="email" placeholder="Enter your email here..." >
+                    </div>
+
+                    <div>
+                    <label for="select-where">Where did u hear from us?</label>
+                    <select id="select-where">
+                        <option value="">Please choose one option:</option>
+                        <option value="friends">Friends and family</option>
+                        <option value="youtube">Youtube video</option>
+                        <option value="podcast">Podcast</option>
+                        <option value="ad">Facebook ad</option>
+                        <option value="others">Others</option>
+                    </select>
+                    </div>
+
+                    <div>
+                    <label for="select-where"
+                        >Which of the following features did you find most useful on our website?</label
+                    >
+                    <select id="select-package">
+                        <option value="">Please choose one option:</option>
+                        <option value="friends">Gallery</option>
+                        <option value="youtube">Shop</option>
+                        <option value="podcast">Sitemap</option>
+                        <option value="ad">Content page</option>
+                        <option value="others">Others</option>
+                    </select>
+                    </div>
+
+                    <label>How was the exprience:</label>
+                    <div class="rating-col">
+                    <input
+                        type="radio"
+                        class="radio-custom"
+                        id="rating-1"
+                        name="rating"
+                        value="1">
+                    <label for="rating-1" class="radio-custom-label">1</label>
+                    <input
+                        type="radio"
+                        class="radio-custom"
+                        id="rating-2"
+                        name="rating"
+                        value="2">
+                    
+                    <label for="rating-2" class="radio-custom-label">2</label>
+                    <input
+                        type="radio"
+                        class="radio-custom"
+                        id="rating-3"
+                        name="rating"
+                        value="3">
+                    
+                    <label for="rating-3" class="radio-custom-label">3</label>
+                    <input
+                        type="radio"
+                        class="radio-custom"
+                        id="rating-4"
+                        name="rating"
+                        value="4">
+                    
+                    <label for="rating-4" class="radio-custom-label">4</label>
+                    <input
+                        type="radio"
+                        class="radio-custom"
+                        id="rating-5"
+                        name="rating"
+                        value="5">
+                    
+                    <label for="rating-5" class="radio-custom-label">5</label>
+                    <input
+                        type="radio"
+                        class="radio-custom"
+                        id="rating-6"
+                        name="rating"
+                        value="6">
+                    
+                    <label for="rating-6" class="radio-custom-label">6</label>
+                    <input
+                        type="radio"
+                        class="radio-custom"
+                        id="rating-7"
+                        name="rating"
+                        value="7">
+                    
+                    <label for="rating-7" class="radio-custom-label">7</label>
+                    <input
+                        type="radio"
+                        class="radio-custom"
+                        id="rating-8"
+                        name="rating"
+                        value="8">
+                    
+                    <label for="rating-8" class="radio-custom-label">8</label>
+                    <input
+                        type="radio"
+                        class="radio-custom"
+                        id="rating-9"
+                        name="rating"
+                        value="9">
+                    
+                    <label for="rating-9" class="radio-custom-label">9</label>
+                    <input
+                        type="radio"
+                        class="radio-custom"
+                        id="rating-10"
+                        name="rating"
+                        value="10">
+                    
+                    <label for="rating-10" class="radio-custom-label">10</label>
+                    </div>
+                    <div class="feedback-form">
+                    <label for="feedback-message">Feedback:</label>
+                    <textarea
+                        id="feedback-message"
+                        name="feedback-message"
+                        placeholder="Enter your feedback">
+                    </textarea>
+                    </div>
+                    <p id="message"></p>
+                    <button class="btn btn--form">Submit</button>
+                </form>
+                <div class="popup" id="popup">
+                    <h2>Thank you!</h2>
+                    <p>Your details has been successfully submitted. Thanks!</p>
+                    <button
+                    type="button"
+                    class="btn btn--form"
+                    onclick="closePopup()"
+                    >
+                    OK
+                    </button>
+                </div>
+                
+            </div>
+                </section>
+                <script src="index.js"></script>
+
+                <section class="footer">
+
+                    <footer>
+                        <div class="page-editor-name">
+                            <p> Page Editor - <a href="file:///C:/Users/hp/Documents/page%20editor/index.html" class="page-editor-homepage"> Ashini Hewagamage </a> </p>
+                        </div>
+                    </footer>
+                </section>
+            </div>
+
+        <section class="footer">
+
+            <footer>
+                <div class="row">
+                    <div class="col-1">
+                        <img src="WhatsApp_Image_2024-03-27_at_08.16.44_4fc4728a-removebg-preview.png" class="footer-logo" alt="">
+                        <div class="para">
+                            <p> 
+                                "EcoEden: Preserving ecosystems, conserving biodiversity, restoring habitats, protecting species, fostering harmony between humanity and nature for future generations."
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-2">
+                        <h3> Contact Us</h3>
+                        <br>
+                        <p>57 Ramakrishna Rd, </p>
+                        <p> Colombo 00600 </p>
+                        <p class="email-id"> hello@EcoEden.com </p>
+                        <h4> 0762472300 </h4>
+                    </div>
+                    <div class="col-3">
+                        <div class=heading-links> <h3> Links </h3>  </div>
+                        <br>
+                        <ul>
+                            <li>
+                                <li> <a href="home.html"> Home </a></li>
+                                <li> <a href="gallery.html"> Gallery </a></li>
+                                <li> <a href="shop.html"> Shop </a></li>
+                                <li> <a href="profile.html"> Profile </a></li>
+                                <li> <a href="feecback.html"> Feedback </a></li>
+                                <li> <a href="team.html"> Team </a></li>
+                            </li>
+                        </ul>
+                    </div>
+
+                
+                </div>
+            </footer>
+        </section>
+
+</body>
+</html>
